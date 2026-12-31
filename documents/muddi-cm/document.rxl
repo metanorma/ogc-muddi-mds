@@ -31,4 +31,4 @@
 <p>This OGC Standard provides the full set of MUDDI conceptual models and their requirements.</p>
 </abstract><status><stage>draft</stage></status><copyright><from>2026</from><owner><organization>
 <name>Open Geospatial Consortium</name>
-<abbreviation>OGC</abbreviation></organization></owner></copyright><keyword>ogcdoc</keyword><keyword>MUDDI</keyword><keyword>underground data</keyword><ext><doctype>standard</doctype><subdoctype>conceptual-model</subdoctype><flavor>ogc</flavor></ext></bibdata>
+<abbreviation>OGC</abbreviation></organization></owner></copyright><keyword><vocab>ogcdoc</vocab></keyword><keyword><vocab>MUDDI</vocab></keyword><keyword><vocab>underground data</vocab></keyword><ext><doctype>standard</doctype><subdoctype>conceptual-model</subdoctype><flavor>ogc</flavor><stage>draft</stage></ext></bibdata>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="2.9.9" schema-version="v2.1.6" flavor="ogc">
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="2.10.6" schema-version="v2.3.0" flavor="ogc">
 <bibdata type="standard">
 <title language="en" type="main">OGC MUDDI Conceptual Model</title>
 <docidentifier type="ogc-internal" primary="true">22-999</docidentifier><docidentifier type="ogc-external">http://www.opengis.net/doc/XXX/YYYYY</docidentifier><docnumber>22-999</docnumber><date type="published"><on>2023-01-01</on></date><date type="issued"><on>2023-01-01</on></date><date type="received"><on>2023-01-01</on></date><contributor><role type="author"><description>committee</description></role><organization>
@@ -33,8 +33,8 @@
 <p>This OGC Standard provides the full set of MUDDI conceptual models and their requirements.</p>
 </abstract><status><stage>draft</stage></status><copyright><from>2026</from><owner><organization>
 <name>Open Geospatial Consortium</name>
-<abbreviation>OGC</abbreviation></organization></owner></copyright><keyword>ogcdoc</keyword><keyword>MUDDI</keyword><keyword>underground data</keyword><ext><doctype>standard</doctype><subdoctype>conceptual-model</subdoctype><flavor>ogc</flavor></ext></bibdata><metanorma-extension><semantic-metadata><stage-published>false</stage-published></semantic-metadata>
-<presentation-metadata><document-scheme>2022</document-scheme><color-admonition-caution>rgb(79, 129, 189)</color-admonition-caution><color-admonition-editor>rgb(79, 129, 189)</color-admonition-editor><color-admonition-important>rgb(79, 129, 189)</color-admonition-important><color-admonition-note>rgb(79, 129, 189)</color-admonition-note><color-admonition-safety-precaution>rgb(79, 129, 189)</color-admonition-safety-precaution><color-admonition-tip>rgb(79, 129, 189)</color-admonition-tip><color-admonition-todo>rgb(79, 129, 189)</color-admonition-todo><color-admonition-warning>rgb(79, 129, 189)</color-admonition-warning><color-background-definition-description>rgb(242, 251, 255)</color-background-definition-description><color-background-definition-term>rgb(215, 243, 255)</color-background-definition-term><color-background-page>rgb(33, 55, 92)</color-background-page><color-background-table-header>rgb(33, 55, 92)</color-background-table-header><color-background-table-row-even>rgb(252, 246, 222)</color-background-table-row-even><color-background-table-row-odd>rgb(254, 252, 245)</color-background-table-row-odd><color-background-term-admitted-label>rgb(223, 236, 249)</color-background-term-admitted-label><color-background-term-deprecated-label>rgb(237, 237, 238)</color-background-term-deprecated-label><color-background-term-preferred-label>rgb(249, 235, 187)</color-background-term-preferred-label><color-background-text-label-legacy>rgb(33, 60, 107)</color-background-text-label-legacy><color-secondary-shade-1>rgb(0, 177, 255)</color-secondary-shade-1><color-secondary-shade-2>rgb(0, 177, 255)</color-secondary-shade-2><color-text>rgb(88, 89, 91)</color-text><color-text-title>rgb(33, 55, 92)</color-text-title><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>2</doc-toc-heading-levels><pdf-toc-heading-levels>2</pdf-toc-heading-levels></presentation-metadata><table anchor="_misccontainer_anchor_aliases" id="_28ed867e-4780-82d7-9553-9deecb656953"><tbody><tr><th>/req/core</th><td>/req/core</td><td>_req_core</td></tr><tr><th>/req/core/classes-concepts</th><td>/req/core/classes-concepts</td><td>_req_core_classes-concepts</td></tr><tr><th>/req/core/classes-associations</th><td>/req/core/classes-associations</td><td>_req_core_classes-associations</td></tr><tr><th>/req/core/classes-attributes</th><td>/req/core/classes-attributes</td><td>_req_core_classes-attributes</td></tr><tr><th>/req/core/concrete-value-types</th><td>/req/core/concrete-value-types</td><td>_req_core_concrete-value-types</td></tr><tr><th>/req/extended</th><td>/req/extended</td><td>_req_extended</td></tr><tr><th>/req/extended/classes-concepts</th><td>/req/extended/classes-concepts</td><td>_req_extended_classes-concepts</td></tr><tr><th>/req/extended/classes-associations</th><td>/req/extended/classes-associations</td><td>_req_extended_classes-associations</td></tr><tr><th>/req/extended/classes-attributes</th><td>/req/extended/classes-attributes</td><td>_req_extended_classes-attributes</td></tr><tr><th>/req/extended/concrete-value-types</th><td>/req/extended/concrete-value-types</td><td>_req_extended_concrete-value-types</td></tr><tr><th>/conf/core</th><td>/conf/core</td><td>_conf_core</td></tr><tr><th>/conf/core/classes-concepts</th><td>/conf/core/classes-concepts</td><td>_conf_core_classes-concepts</td></tr><tr><th>/conf/core/classes-associations</th><td>/conf/core/classes-associations</td><td>_conf_core_classes-associations</td></tr><tr><th>/conf/core/classes-attributes</th><td>/conf/core/classes-attributes</td><td>_conf_core_classes-attributes</td></tr><tr><th>/conf/core/concrete-value-types</th><td>/conf/core/concrete-value-types</td><td>_conf_core_concrete-value-types</td></tr><tr><th>/conf/extended</th><td>/conf/extended</td><td>_conf_extended</td></tr><tr><th>/conf/extended/classes-concepts</th><td>/conf/extended/classes-concepts</td><td>_conf_extended_classes-concepts</td></tr><tr><th>/conf/extended/classes-attributes</th><td>/conf/extended/classes-attributes</td><td>_conf_extended_classes-attributes</td></tr><tr><th>/conf/extended/classes-associations</th><td>/conf/extended/classes-associations</td><td>_conf_extended_classes-associations</td></tr><tr><th>/conf/extended/concrete-value-types</th><td>/conf/extended/concrete-value-types</td><td>_conf_extended_concrete-value-types</td></tr></tbody></table></metanorma-extension>
+<abbreviation>OGC</abbreviation></organization></owner></copyright><keyword><vocab>ogcdoc</vocab></keyword><keyword><vocab>MUDDI</vocab></keyword><keyword><vocab>underground data</vocab></keyword><ext><doctype>standard</doctype><subdoctype>conceptual-model</subdoctype><flavor>ogc</flavor><stage>draft</stage></ext></bibdata><metanorma-extension><semantic-metadata><stage-published>false</stage-published></semantic-metadata>
+<presentation-metadata><document-scheme>2022</document-scheme><output-extensions>xml,html,pdf,doc,rxl</output-extensions><color-admonition-caution>rgb(79, 129, 189)</color-admonition-caution><color-admonition-editor>rgb(79, 129, 189)</color-admonition-editor><color-admonition-important>rgb(79, 129, 189)</color-admonition-important><color-admonition-note>rgb(79, 129, 189)</color-admonition-note><color-admonition-safety-precaution>rgb(79, 129, 189)</color-admonition-safety-precaution><color-admonition-tip>rgb(79, 129, 189)</color-admonition-tip><color-admonition-todo>rgb(79, 129, 189)</color-admonition-todo><color-admonition-warning>rgb(79, 129, 189)</color-admonition-warning><color-background-definition-description>rgb(242, 251, 255)</color-background-definition-description><color-background-definition-term>rgb(215, 243, 255)</color-background-definition-term><color-background-page>rgb(33, 55, 92)</color-background-page><color-background-table-header>rgb(33, 55, 92)</color-background-table-header><color-background-table-row-even>rgb(252, 246, 222)</color-background-table-row-even><color-background-table-row-odd>rgb(254, 252, 245)</color-background-table-row-odd><color-background-term-admitted-label>rgb(223, 236, 249)</color-background-term-admitted-label><color-background-term-deprecated-label>rgb(237, 237, 238)</color-background-term-deprecated-label><color-background-term-preferred-label>rgb(249, 235, 187)</color-background-term-preferred-label><color-background-text-label-legacy>rgb(33, 60, 107)</color-background-text-label-legacy><color-secondary-shade-1>rgb(0, 177, 255)</color-secondary-shade-1><color-secondary-shade-2>rgb(0, 177, 255)</color-secondary-shade-2><color-text>rgb(88, 89, 91)</color-text><color-text-title>rgb(33, 55, 92)</color-text-title><toc-heading-levels>2</toc-heading-levels><html-toc-heading-levels>2</html-toc-heading-levels><doc-toc-heading-levels>2</doc-toc-heading-levels><pdf-toc-heading-levels>2</pdf-toc-heading-levels></presentation-metadata><table anchor="_misccontainer_anchor_aliases" id="_28ed867e-4780-82d7-9553-9deecb656953"><tbody><tr><th>/req/core</th><td>/req/core</td><td>_req_core</td></tr><tr><th>/req/core/classes-concepts</th><td>/req/core/classes-concepts</td><td>_req_core_classes-concepts</td></tr><tr><th>/req/core/classes-associations</th><td>/req/core/classes-associations</td><td>_req_core_classes-associations</td></tr><tr><th>/req/core/classes-attributes</th><td>/req/core/classes-attributes</td><td>_req_core_classes-attributes</td></tr><tr><th>/req/core/concrete-value-types</th><td>/req/core/concrete-value-types</td><td>_req_core_concrete-value-types</td></tr><tr><th>/req/extended</th><td>/req/extended</td><td>_req_extended</td></tr><tr><th>/req/extended/classes-concepts</th><td>/req/extended/classes-concepts</td><td>_req_extended_classes-concepts</td></tr><tr><th>/req/extended/classes-associations</th><td>/req/extended/classes-associations</td><td>_req_extended_classes-associations</td></tr><tr><th>/req/extended/classes-attributes</th><td>/req/extended/classes-attributes</td><td>_req_extended_classes-attributes</td></tr><tr><th>/req/extended/concrete-value-types</th><td>/req/extended/concrete-value-types</td><td>_req_extended_concrete-value-types</td></tr><tr><th>/conf/core</th><td>/conf/core</td><td>_conf_core</td></tr><tr><th>/conf/core/classes-concepts</th><td>/conf/core/classes-concepts</td><td>_conf_core_classes-concepts</td></tr><tr><th>/conf/core/classes-associations</th><td>/conf/core/classes-associations</td><td>_conf_core_classes-associations</td></tr><tr><th>/conf/core/classes-attributes</th><td>/conf/core/classes-attributes</td><td>_conf_core_classes-attributes</td></tr><tr><th>/conf/core/concrete-value-types</th><td>/conf/core/concrete-value-types</td><td>_conf_core_concrete-value-types</td></tr><tr><th>/conf/extended</th><td>/conf/extended</td><td>_conf_extended</td></tr><tr><th>/conf/extended/classes-concepts</th><td>/conf/extended/classes-concepts</td><td>_conf_extended_classes-concepts</td></tr><tr><th>/conf/extended/classes-attributes</th><td>/conf/extended/classes-attributes</td><td>_conf_extended_classes-attributes</td></tr><tr><th>/conf/extended/classes-associations</th><td>/conf/extended/classes-associations</td><td>_conf_extended_classes-associations</td></tr><tr><th>/conf/extended/concrete-value-types</th><td>/conf/extended/concrete-value-types</td><td>_conf_extended_concrete-value-types</td></tr></tbody></table></metanorma-extension>
 <boilerplate><copyright-statement>
 
 <clause id="_2cd773fc-8495-2dfa-91a1-d57da3fc5833" obligation="normative">
@@ -387,14 +387,14 @@
 </clause>
 </clause>
 
-<clause id="_4310aa75-a580-5e5a-ee01-fd30046f8a21" obligation="normative">
+<clause id="_d1070b08-7346-c7f2-b5d5-1d8f3817823b" obligation="normative">
 <title id="_623367d1-f490-171b-f7a4-a3a6ad3346e8">Conceptual model requirements</title>
 <clause id="_d1f51d37-4058-eeea-afb0-9f19f3e5f39a" obligation="normative">
 <title id="_5f4b6e39-1b0d-5578-3593-0f263f988427">General</title>
 <p id="_9984d3c5-e66e-432d-29e1-8ba34bb8f826">This clause specifies the requirements for the conceptual model.</p>
 </clause>
 
-<clause id="_eb2b1f56-95be-0331-b7a1-967ec50e13ea" anchor="model-reqs-core" obligation="normative">
+<clause id="_ac8e7662-b6db-59a3-e71c-faaedd7ffa1c" anchor="model-reqs-core" obligation="normative">
 <title id="_432ecf2a-6b67-23f6-77e7-74261f6277dd">Requirements of the Core conceptual model</title>
 <p id="_845536ce-42f7-37c4-6928-dc2fb6304304">The classes of the Core package of the conceptual model are:</p>
 
@@ -420,39 +420,39 @@
 </li>
 </ul>
 
-<requirement id="_25d44c01-13ba-812e-5d2d-4dc8cea9ad70" model="ogc" type="class" anchor="/req/core">
-<title>Logical implementation of the Core conceptual model</title><identifier>/req/core</identifier><subject>Logical model</subject><description id="_4d1c37e0-17d9-c7cc-ef2a-9740eb063133"><p id="_613a1b5a-4987-e295-1a85-b4daa39e0572">A logical model implementation must implement the MUDDI Core conceptual model.</p>
+<requirement id="_536d3900-227e-1b34-f12b-e106fcba0ae3" model="ogc" type="class" anchor="/req/core"><title>Logical implementation of the Core conceptual model</title><identifier>/req/core</identifier><subject>Logical model</subject>
+<description id="_4d1c37e0-17d9-c7cc-ef2a-9740eb063133"><p id="_613a1b5a-4987-e295-1a85-b4daa39e0572">A logical model implementation must implement the MUDDI Core conceptual model.</p>
 </description><requirement id="_8caea11f-4df3-3dc8-4566-3416dcb2b719" model="ogc" type="general"> <identifier>/req/core/classes-concepts</identifier></requirement><requirement id="_1d7c0671-14d8-c807-5694-300acc04a3d0" model="ogc" type="general"> <identifier>/req/core/classes-associations</identifier></requirement><requirement id="_f9d80986-be18-e1bf-e34b-be530cd64946" model="ogc" type="general"> <identifier>/req/core/classes-attributes</identifier></requirement><requirement id="_fd76cb77-1f93-28fe-bbf3-17b8144f41c0" model="ogc" type="general"> <identifier>/req/core/concrete-value-types</identifier></requirement><component id="_6837671f-76b9-c5a9-0283-10c698d1cd15" class="guidance"><p id="_81a1a261-a264-4b9c-145e-1be18abd10ea">The MUDDI core conceptual models are illustrated in <xref target="figure-EAID_76FDCDFB_19E5_47b6_9D21_E6450814059F"/>.</p>
 </component>
 
 </requirement>
 
-<requirement id="_a1878876-7845-d1f2-2f24-1945d0fd45f4" model="ogc" anchor="/req/core/classes-concepts">
-<title>Specification of concepts in the core conceptual models</title><identifier>/req/core/classes-concepts</identifier><description id="_81d9a8f6-d0a9-9dd9-05f6-a61cdc7934c6"><p id="_ddd9132c-18c9-27a1-6ea5-c9675ceea4d8">For each UML class defined or referenced in the Core Package, the logical model SHALL contain an element which represents the same concept as that defined for the UML class.</p>
+<requirement id="_15479988-6454-9095-2a06-66fa359cb756" model="ogc" anchor="/req/core/classes-concepts"><title>Specification of concepts in the core conceptual models</title><identifier>/req/core/classes-concepts</identifier>
+<description id="_81d9a8f6-d0a9-9dd9-05f6-a61cdc7934c6"><p id="_ddd9132c-18c9-27a1-6ea5-c9675ceea4d8">For each UML class defined or referenced in the Core Package, the logical model SHALL contain an element which represents the same concept as that defined for the UML class.</p>
 </description>
 
 </requirement>
 
-<requirement id="_dd684aa6-68a3-e509-34d9-0c3be4ee313d" model="ogc" anchor="/req/core/classes-associations">
-<title>Specification of associations in the core conceptual models</title><identifier>/req/core/classes-associations</identifier><description id="_2333354d-677b-aeb1-6516-af4a38e5fbce"><p id="_2265bd11-2777-5478-2c5a-558db4f2ef22">For each UML class defined or referenced in the Core Package, the logical model SHALL represent associations with the same source, target, direction, roles, and multiplicities as those of the UML class.</p>
+<requirement id="_47fe59f0-bb17-cd7d-bf3c-b47423378f88" model="ogc" anchor="/req/core/classes-associations"><title>Specification of associations in the core conceptual models</title><identifier>/req/core/classes-associations</identifier>
+<description id="_2333354d-677b-aeb1-6516-af4a38e5fbce"><p id="_2265bd11-2777-5478-2c5a-558db4f2ef22">For each UML class defined or referenced in the Core Package, the logical model SHALL represent associations with the same source, target, direction, roles, and multiplicities as those of the UML class.</p>
 </description>
 
 </requirement>
 
-<requirement id="_e048d69e-e1a6-9aaf-f59c-a8738ec7e8ad" model="ogc" anchor="/req/core/classes-attributes">
-<title>Specification of attributes in the core conceptual models</title><identifier>/req/core/classes-attributes</identifier><description id="_e23f88dd-e6eb-860c-03ef-646a77674394"><p id="_f10db2f8-d058-fcd4-9409-5f03f183b913">For each UML class defined or referenced in the Core Package, the logical model SHALL represent the attributes of the UML class including the name, definition, type, and multiplicity.</p>
+<requirement id="_bc455595-b7b1-60e0-8778-cc9f5113a34b" model="ogc" anchor="/req/core/classes-attributes"><title>Specification of attributes in the core conceptual models</title><identifier>/req/core/classes-attributes</identifier>
+<description id="_e23f88dd-e6eb-860c-03ef-646a77674394"><p id="_f10db2f8-d058-fcd4-9409-5f03f183b913">For each UML class defined or referenced in the Core Package, the logical model SHALL represent the attributes of the UML class including the name, definition, type, and multiplicity.</p>
 </description>
 
 </requirement>
 
-<requirement id="_d9530f4a-b8c2-328e-fad9-698f90a4c164" model="ogc" anchor="/req/core/concrete-value-types">
-<title>Abstract value types in core conceptual models replaced with concrete value types</title><identifier>/req/core/concrete-value-types</identifier><description id="_882952c6-2918-bca1-f4d7-d1edfa4032fd"><p id="_5e14065e-3430-7764-6d3a-d38ba4d99319">For each attribute specified with the AbstractValueType value type in a UML class defined or referenced in the Core Package, the logical model SHALL provide a concrete value type for that attribute that replaces the AbstractValueType value type.</p>
+<requirement id="_d0308962-9e2e-8454-7503-2e4e7193a25a" model="ogc" anchor="/req/core/concrete-value-types"><title>Abstract value types in core conceptual models replaced with concrete value types</title><identifier>/req/core/concrete-value-types</identifier>
+<description id="_882952c6-2918-bca1-f4d7-d1edfa4032fd"><p id="_5e14065e-3430-7764-6d3a-d38ba4d99319">For each attribute specified with the AbstractValueType value type in a UML class defined or referenced in the Core Package, the logical model SHALL provide a concrete value type for that attribute that replaces the AbstractValueType value type.</p>
 </description>
 
 </requirement>
 </clause>
 
-<clause id="_c265ea83-2da9-5ba6-55e4-49bcf18f78c0" anchor="model-reqs-extended" obligation="normative">
+<clause id="_6ea448e9-0f71-6a93-3a46-85587bb68369" anchor="model-reqs-extended" obligation="normative">
 <title id="_f50c3fae-f656-f3f4-061f-4dc14451360c">Requirements for the extended conceptual models</title>
 <p id="_5242543e-813d-3a23-3e9b-1be566e656a7">The logical model may decide on which UML classes in the extended conceptual models to implement on an as needed basis.</p>
 
@@ -460,40 +460,40 @@
 
 <p id="_3789d247-9362-cfd2-6bd9-06e9fe427c21">Therefore by default, if the minimum obligation in a relationship to a UML class is zero, then that UML class does not have to be implemented.</p>
 
-<requirement id="_6fbd3a96-0434-7022-7c27-5573fd28c9de" model="ogc" type="class" anchor="/req/extended">
-<title>Logical implementation of extended conceptual models</title><identifier>/req/extended</identifier><subject>Logical model</subject><description id="_745d3f2e-48f8-fa25-bd4f-5126ac240999"><p id="_6e656d35-b4b9-103b-8be5-67fdb6030c3a">A logical model implementation may implement any of the MUDDI extended conceptual models.</p>
+<requirement id="_6a385184-a3a4-48d4-b5cc-5b8d6b3a21c1" model="ogc" type="class" anchor="/req/extended"><title>Logical implementation of extended conceptual models</title><identifier>/req/extended</identifier><subject>Logical model</subject>
+<description id="_745d3f2e-48f8-fa25-bd4f-5126ac240999"><p id="_6e656d35-b4b9-103b-8be5-67fdb6030c3a">A logical model implementation may implement any of the MUDDI extended conceptual models.</p>
 </description><requirement id="_4aec12ff-4f75-1f7c-f1ca-0a64f7d951f9" model="ogc" type="general"> <identifier>/req/extended/classes-concepts</identifier></requirement><requirement id="_6fb19423-9554-2212-cc01-53482af3f254" model="ogc" type="general"> <identifier>/req/extended/classes-associations</identifier></requirement><requirement id="_16ec63a1-6275-46d5-4e74-1601d3d409fd" model="ogc" type="general"> <identifier>/req/extended/classes-attributes</identifier></requirement><requirement id="_28fa3791-00a6-23b2-14c2-08a2d88c4ac6" model="ogc" type="general"> <identifier>/req/extended/concrete-value-types</identifier></requirement><component id="_cac92884-0d51-ecf1-7c76-14079326af29" class="guidance"><p id="_0a323a07-0440-51ae-bb47-63564d55ecb6">The MUDDI extended conceptual models are illustrated in <xref target="figure-EAID_9499129E_BD74_4df2_9AC5_680582E4CD47"/>.</p>
 </component>
 
 </requirement>
 
-<requirement id="_0f813108-0890-6dfa-e7e2-f3280f35417a" model="ogc" anchor="/req/extended/classes-concepts">
-<title>Specification of concepts in the extended conceptual models</title><identifier>/req/extended/classes-concepts</identifier><description id="_a3319af1-7a2b-ff97-f385-965c47762e87"><p id="_2d3b7ce6-b4ac-9bfa-5996-7c5eea928485">For each UML class adopted from the Extended Package to be implemented in the logical model, the logical model SHALL contain an element which represents the same concept as that defined for the UML class.</p>
+<requirement id="_a49096d5-189f-2c53-1c1b-c8f18746eff1" model="ogc" anchor="/req/extended/classes-concepts"><title>Specification of concepts in the extended conceptual models</title><identifier>/req/extended/classes-concepts</identifier>
+<description id="_a3319af1-7a2b-ff97-f385-965c47762e87"><p id="_2d3b7ce6-b4ac-9bfa-5996-7c5eea928485">For each UML class adopted from the Extended Package to be implemented in the logical model, the logical model SHALL contain an element which represents the same concept as that defined for the UML class.</p>
 </description>
 
 </requirement>
 
-<requirement id="_500d797c-bf68-5614-e880-c4b0c5c9be10" model="ogc" anchor="/req/extended/classes-associations">
-<title>Specification of associations in the extended conceptual models</title><identifier>/req/extended/classes-associations</identifier><description id="_bbb0be3e-cc5d-9543-25e3-40d891a3384b"><p id="_d95f72a9-6227-4b02-30b4-2390411ed7eb">For each UML class adopted from the Extended Package to be implemented in the logical model, the logical model SHALL represent associations with the same source, target, direction, roles, and multiplicities as those of the UML class.</p>
+<requirement id="_244cb138-4fb6-b355-ee8c-2b119e579d01" model="ogc" anchor="/req/extended/classes-associations"><title>Specification of associations in the extended conceptual models</title><identifier>/req/extended/classes-associations</identifier>
+<description id="_bbb0be3e-cc5d-9543-25e3-40d891a3384b"><p id="_d95f72a9-6227-4b02-30b4-2390411ed7eb">For each UML class adopted from the Extended Package to be implemented in the logical model, the logical model SHALL represent associations with the same source, target, direction, roles, and multiplicities as those of the UML class.</p>
 </description>
 
 </requirement>
 
-<requirement id="_18d9d9f0-f466-3d2a-110f-da14f12458d0" model="ogc" anchor="/req/extended/classes-attributes">
-<title>Specification of attributes in the extended conceptual models</title><identifier>/req/extended/classes-attributes</identifier><description id="_af6d493a-9e26-7e23-ec15-a13e436464fa"><p id="_ee774ff8-7caf-e766-860a-085105d9681d">For each UML class adopted from the Extended Package to be implemented in the logical model SHALL represent the attributes of the UML class including the name, definition, type, and multiplicity.</p>
+<requirement id="_f1c8e2eb-6026-58ef-835a-b79b7083f0fe" model="ogc" anchor="/req/extended/classes-attributes"><title>Specification of attributes in the extended conceptual models</title><identifier>/req/extended/classes-attributes</identifier>
+<description id="_af6d493a-9e26-7e23-ec15-a13e436464fa"><p id="_ee774ff8-7caf-e766-860a-085105d9681d">For each UML class adopted from the Extended Package to be implemented in the logical model SHALL represent the attributes of the UML class including the name, definition, type, and multiplicity.</p>
 </description>
 
 </requirement>
 
-<requirement id="_f0c4fea4-3c4d-6c98-d389-6ed15aab205c" model="ogc" anchor="/req/extended/concrete-value-types">
-<title>Abstract value types in the extended conceptual models replaced with concrete value types</title><identifier>/req/extended/concrete-value-types</identifier><description id="_ec97a006-1ed6-977d-357a-55c11e37ed34"><p id="_d6f23130-2db9-689d-7147-9682870c8574">For each attribute specified with the AbstractValueType value type in a UML class adopted from the Extended Package, the logical model SHALL provide a concrete value type for that attribute that replaces the AbstractValueType value type.</p>
+<requirement id="_007106b6-72e6-da90-d08e-c0fc9e1bc752" model="ogc" anchor="/req/extended/concrete-value-types"><title>Abstract value types in the extended conceptual models replaced with concrete value types</title><identifier>/req/extended/concrete-value-types</identifier>
+<description id="_ec97a006-1ed6-977d-357a-55c11e37ed34"><p id="_d6f23130-2db9-689d-7147-9682870c8574">For each attribute specified with the AbstractValueType value type in a UML class adopted from the Extended Package, the logical model SHALL provide a concrete value type for that attribute that replaces the AbstractValueType value type.</p>
 </description>
 
 </requirement>
 </clause>
 </clause>
 
-<clause id="_3d914164-26f4-c2c3-3469-47b2242d883f" obligation="normative">
+<clause id="_bdabac04-5b41-bca2-895b-fca75af31a02" obligation="normative">
 <title id="_02c92596-a0bd-abc1-2278-1325472f0adf">Conceptual Model package</title>
 <clause id="_326cac18-629f-768c-a7ea-e6a215f6a16a" obligation="normative">
 <title id="_68b33c59-f243-6208-275b-6e0374d47b85">Conceptual Model overview</title>
@@ -510,7 +510,7 @@
 <p id="_e63c1985-16ee-9ed2-1de3-82150f8c7c95">The components of the MUDDI Core Conceptual Model are displayed in this diagram.</p>
 </clause>
 
-<clause id="_c8ffb4b7-a127-7b46-299a-9f9c7de90773" obligation="normative">
+<clause id="_f5990167-a3f8-7eb8-bb49-55b41afe89eb" obligation="normative">
 <title id="_5076bdeb-4890-4f3e-ee5f-a907e9499072">Defining tables</title>
 <table id="_1e365957-1df2-7161-0670-76e160d77422" anchor="section-Class-EAID_B37596DE_D730_44e4_8F5C_5A1A6484E922" width="100%">
 <name id="_f41528cb-1db1-7b4a-10b5-83f38882a4c3">Elements of “Conceptual Model::AbstractValueType” (Type)</name>
@@ -746,13 +746,13 @@
 </tr></tbody>
 </table>
 
-<table id="_b7df7b71-b74c-0d29-beb7-222e9ea752a2" anchor="section-Class-EAID_7C14031F_D27E_4f3f_8010_A9E64D6E50F7" width="100%">
+<table id="_249793d3-281f-e8b4-3307-3039b0e87b09" anchor="section-Class-EAID_7C14031F_D27E_4f3f_8010_A9E64D6E50F7" width="100%">
 <name id="_fe9161fd-3976-086c-bc1c-bf0035187f30">Elements of “Conceptual Model::MUDDIAsset” (FeatureType)</name>
 <tbody><tr id="_38169bd4-de40-3488-c967-a528a79eb600"><th id="_807a7cd5-dc2c-0b88-97fe-cd764d9d79d7" valign="middle" align="left">Name</th>
 <td id="_36f1b664-1fe3-74df-5ffd-866609246183" colspan="7" valign="middle" align="left"><p id="_c7fa2ebc-09ae-bc98-7abe-7281e5e3341d">MUDDIAsset</p>
 </td>
-</tr><tr id="_39e28e27-72fe-fa65-598c-f06bd4840b2e"><th id="_f6d4fd3e-d9c8-1b02-8c01-a3840fd67040" valign="middle" align="left">Definition</th>
-<td id="_c9c8fc6e-9703-0491-d6c1-5e533c60522a" colspan="7" valign="middle" align="left"><p id="_82c76b96-e08f-b10e-3786-d3a3b79e5d13">The parent class of built environment infrastructure that can be located, owned, operated, oriented, and consist of material<strong>.</strong></p>
+</tr><tr id="_ffdd842f-57f2-6152-9f59-8b23be3c9b42"><th id="_f6d4fd3e-d9c8-1b02-8c01-a3840fd67040" valign="middle" align="left">Definition</th>
+<td id="_4c2313d3-bf26-a099-48e4-e0d576989ee3" colspan="7" valign="middle" align="left"><p id="_9cc2d1fb-078c-ffa8-5013-689f6936fe6a">The parent class of built environment infrastructure that can be located, owned, operated, oriented, and consist of material*.*</p>
 </td>
 </tr><tr id="_1c16d10e-5837-4c3c-4ab7-939125e8245a"><th id="_9e02a636-05ae-85a2-cba3-b60982e3e9d3" valign="middle" align="left">Stereotype</th>
 <td id="_2a392053-6d0e-44bb-630f-4f71797261b7" colspan="7" valign="middle" align="left"><p id="_7fcc1227-494a-ad85-dddb-c0ad6776e6dd">FeatureType</p>
@@ -942,13 +942,13 @@
 </tr></tbody>
 </table>
 
-<table id="_b5f0f62f-6c7d-47b0-a82f-0f1866fe2414" anchor="section-Class-EAID_26834763_428A_4781_870A_E6D06D12C713" width="100%">
+<table id="_340ee0b7-9554-6508-d2c3-7a10f1d42bf0" anchor="section-Class-EAID_26834763_428A_4781_870A_E6D06D12C713" width="100%">
 <name id="_35cbc5a6-516a-0143-0081-b1f8d1d5fdfd">Elements of “Conceptual Model::NetworkAccessory” (FeatureType)</name>
 <tbody><tr id="_776c1f89-2042-2358-4316-f8aa5fd5b573"><th id="_4fb72c2b-0a79-bb94-c112-fc62eac8954d" valign="middle" align="left">Name</th>
 <td id="_05194f0a-6612-309c-1c26-135136ead620" colspan="7" valign="middle" align="left"><p id="_bde64b35-4e17-7c87-d838-e6e65488635f">NetworkAccessory</p>
 </td>
-</tr><tr id="_318a7b28-64e7-04a3-385f-a7dd6dbb6179"><th id="_3e38372b-6dfa-22cf-1f0b-e492366c0854" valign="middle" align="left">Definition</th>
-<td id="_22456d7f-6461-7408-1bee-1ed2ee0f3de4" colspan="7" valign="middle" align="left"><p id="_2fe63400-22f2-2328-c42d-264545b57524">The parent class of network accessories that play a supporting role for NetworkConveyances<strong>.</strong></p>
+</tr><tr id="_a5966936-c450-22ae-7ba4-06992762e3e6"><th id="_3e38372b-6dfa-22cf-1f0b-e492366c0854" valign="middle" align="left">Definition</th>
+<td id="_827eeb5a-fc87-c971-877e-547077831685" colspan="7" valign="middle" align="left"><p id="_3cc825cc-2b55-7561-524e-47e412f086d3">The parent class of network accessories that play a supporting role for NetworkConveyances*.*</p>
 </td>
 </tr><tr id="_1d30faf3-8916-b207-631d-a12ebdeaa70a"><th id="_88d320d6-6b82-dc74-9eb2-2127f1bda7df" valign="middle" align="left">Stereotype</th>
 <td id="_2c58e72b-8600-5a13-fefd-596a8bfea3f5" colspan="7" valign="middle" align="left"><p id="_25be7c30-b3a5-5b86-95df-80f777bdcbe0">FeatureType</p>
@@ -968,13 +968,13 @@
 </tr></tbody>
 </table>
 
-<table id="_84a08499-334d-3be0-20b3-dab209b0bdb2" anchor="section-Class-EAID_459C1DFA_CB8B_4c79_8B4C_BEE107546395" width="100%">
+<table id="_0253b0a1-c215-5a7f-a0cc-6a88dd85e940" anchor="section-Class-EAID_459C1DFA_CB8B_4c79_8B4C_BEE107546395" width="100%">
 <name id="_90e500cd-c472-6569-947b-8ce067d6fac8">Elements of “Conceptual Model::NetworkAsset” (FeatureType)</name>
 <tbody><tr id="_6dfe8248-fe5c-45b6-8a8a-2cfd6c7ca5f0"><th id="_3c0e2b8f-2e0d-1808-e993-1b0d77f9d748" valign="middle" align="left">Name</th>
 <td id="_e84363b0-9197-3f4d-5603-93688d8f562a" colspan="7" valign="middle" align="left"><p id="_0ab6cb3b-6dd4-0612-ad3f-1ebb67a6fff7">NetworkAsset</p>
 </td>
-</tr><tr id="_2d92af5f-c148-f7c2-9cd9-e61f45001d9a"><th id="_ec676dbe-12f4-c313-e982-2dbca46c42f3" valign="middle" align="left">Definition</th>
-<td id="_b316553f-1547-30ef-107c-e7e97c5d24c1" colspan="7" valign="middle" align="left"><p id="_455aea39-c747-6132-4bff-c5d2c3d941e3">The parent class of network assets and components. <strong>\</strong> Characteristic attribute*: utilityType</p>
+</tr><tr id="_43cac42a-b3f0-0631-09c4-f2a67049f4b0"><th id="_ec676dbe-12f4-c313-e982-2dbca46c42f3" valign="middle" align="left">Definition</th>
+<td id="_352939fd-9ed8-b48e-51d3-45ae323c351d" colspan="7" valign="middle" align="left"><p id="_943fc3e8-cd3a-fdd8-84a0-eed328ef6bde">The parent class of network assets and components.<strong>\</strong> Characteristic attribute*: utilityType</p>
 </td>
 </tr><tr id="_9dc6dd63-bfcf-22dd-807c-f1e01928f5aa"><th id="_1725ecad-62b1-8c70-a0eb-e8d3fc033f00" valign="middle" align="left">Stereotype</th>
 <td id="_d7471177-f266-aa17-b726-d0157fc050d2" colspan="7" valign="middle" align="left"><p id="_67c6216a-5a41-a529-c53b-40509352dbb9">FeatureType</p>
@@ -1299,47 +1299,47 @@
 
 
 
-</sections><annex id="_44a8f3ad-1b9d-2a8d-62aa-4735a7669550" anchor="ats" obligation="normative">
+</sections><annex id="_d5c649d8-8570-c417-b7e0-fa68bed7af5b" anchor="ats" obligation="normative">
 <title id="_a35624d2-6c9c-8346-4edb-b16c9c991b18">Abstract test suite</title>
 <clause id="_fae92dc3-bef8-b303-c8e8-6ad258093ae6" obligation="normative">
 <title id="_18a4bf79-981d-afc9-cb35-cdad62d56565">General</title>
 <p id="_41924523-cdbf-b807-6281-6206bf54016f">This clause specifies the conformance classes and conformance tests for the conceptual model.</p>
 </clause>
 
-<clause id="_c18f3d64-d0cb-6cfb-48cb-9cfd90ad78c8" anchor="conf-model-core" obligation="normative">
+<clause id="_13030627-8a0b-f95d-692e-c5d3c893fcaf" anchor="conf-model-core" obligation="normative">
 <title id="_3c9dcbe7-7c1d-e04b-1099-dd7676486e5a">Conformance test suite of the Core conceptual model</title>
-<requirement id="_d8c77fc3-e4dc-df22-e12f-ff96e2b2c1da" model="ogc" type="conformanceclass" anchor="/conf/core">
-<title>Testing the logical implementation of the Core conceptual model</title><identifier>/conf/core</identifier><subject>Logical model</subject><classification><tag>target</tag><value>/req/core</value></classification><description id="_1359ad2d-3dbd-6e2a-4178-2a992f5c1321"><p id="_ef216d99-6085-fdfd-2ae7-a59f04288d63">Test whether the logical model implementation fully implements the MUDDI Core conceptual model.</p>
+<requirement id="_c385a8d9-e510-fe00-e217-8d4e8cbbd48b" model="ogc" type="conformanceclass" anchor="/conf/core"><title>Testing the logical implementation of the Core conceptual model</title><identifier>/conf/core</identifier><subject>Logical model</subject><classification><tag>target</tag><value>/req/core</value></classification>
+<description id="_1359ad2d-3dbd-6e2a-4178-2a992f5c1321"><p id="_ef216d99-6085-fdfd-2ae7-a59f04288d63">Test whether the logical model implementation fully implements the MUDDI Core conceptual model.</p>
 </description><requirement id="_7989f750-56f8-ec9f-fb1b-dd81e736fdd2" model="ogc" type="verification"> <identifier>/conf/core/classes-concepts</identifier></requirement><requirement id="_7dcc40a0-e861-80fa-a378-50e620cf3951" model="ogc" type="verification"> <identifier>/conf/core/classes-associations</identifier></requirement><requirement id="_80160913-132b-16a5-8c8a-03c452999d8e" model="ogc" type="verification"> <identifier>/conf/core/classes-attributes</identifier></requirement><requirement id="_ac1ebf9a-6710-5d1f-279e-41551fd6318b" model="ogc" type="verification"> <identifier>/conf/core/concrete-value-types</identifier></requirement>
 
 </requirement>
 
-<requirement id="_79ac4708-5b1d-cc4a-fc93-35fae0761b81" model="ogc" type="verification" anchor="/conf/core/classes-concepts">
-<title>Testing logical model concepts from core conceptual models</title><identifier>/conf/core/classes-concepts</identifier><classification><tag>target</tag><value>/req/core/classes-concepts</value></classification><component id="_e78d99e7-dc3d-0321-5480-5ff528daf423" class="test-purpose"><p id="_5c58d7d8-cfa2-b6ed-6262-c0b0871fe8c0">To validate that the logical model correctly implements all UML classes defined or referenced in the Core Package.</p>
+<requirement id="_8b9096aa-0eec-7a9f-aaf4-24fa0db73b2a" model="ogc" type="verification" anchor="/conf/core/classes-concepts"><title>Testing logical model concepts from core conceptual models</title><identifier>/conf/core/classes-concepts</identifier><classification><tag>target</tag><value>/req/core/classes-concepts</value></classification>
+<component id="_e78d99e7-dc3d-0321-5480-5ff528daf423" class="test-purpose"><p id="_5c58d7d8-cfa2-b6ed-6262-c0b0871fe8c0">To validate that the logical model correctly implements all UML classes defined or referenced in the Core Package.</p>
 </component><component id="_6badf280-1520-9ff8-e8ab-c2d879354df4" class="test-method-type"><p id="_a734ba91-3805-1daf-ad48-6d9073788ef4">Manual Inspection</p>
 </component><description id="_bb46b2ac-7390-600e-07df-a8c8811d1f69"><p id="_e810b935-670d-5821-ba2a-56b8abb6d6f2">Validate that the logical model contains a data element which represents the same concept as that defined for the UML class.</p>
 </description>
 
 </requirement>
 
-<requirement id="_e22b6a45-37da-377d-9304-93f5326151d7" model="ogc" type="verification" anchor="/conf/core/classes-associations">
-<title>Testing logical model associations from core conceptual models</title><identifier>/conf/core/classes-associations</identifier><classification><tag>target</tag><value>/req/core/classes-associations</value></classification><component id="_7e4e23b1-5cd7-f36c-814d-060a44542f9e" class="test-purpose"><p id="_ff6f770c-8f7f-1adf-711e-f061f69006cf">To validate that the logical model correctly implements all UML associations defined or referenced in the Core Package.</p>
+<requirement id="_b52bd826-97fc-9361-3ee2-68b68305b67d" model="ogc" type="verification" anchor="/conf/core/classes-associations"><title>Testing logical model associations from core conceptual models</title><identifier>/conf/core/classes-associations</identifier><classification><tag>target</tag><value>/req/core/classes-associations</value></classification>
+<component id="_7e4e23b1-5cd7-f36c-814d-060a44542f9e" class="test-purpose"><p id="_ff6f770c-8f7f-1adf-711e-f061f69006cf">To validate that the logical model correctly implements all UML associations defined or referenced in the Core Package.</p>
 </component><component id="_6a33082d-160b-5f91-220d-1efdd4ad7798" class="test-method-type"><p id="_4c1dc82c-7936-2841-a03e-3ffe9e277ece">Manual Inspection</p>
 </component><description id="_bc6c87c7-f6a9-3167-da5b-f49d7058676e"><p id="_6322a74c-6427-5925-a320-51396a6c7317">Validate that all UML associations in the Core package UML models are represented in the logical model. Validate that those relationships have the same source, target, direction, roles, and multiplicities as those documented in the Core package.</p>
 </description>
 
 </requirement>
 
-<requirement id="_b9a9ccac-63d8-68f1-9c2b-60b0c287abce" model="ogc" type="verification" anchor="/conf/core/classes-attributes">
-<title>Testing logical model attributes from core conceptual models</title><identifier>/conf/core/classes-attributes</identifier><classification><tag>target</tag><value>/req/core/classes-attributes</value></classification><component id="_988b673a-3743-3322-0115-ffa88d9dd9e5" class="test-purpose"><p id="_e83eeb04-673c-552f-024d-adbbbfa204a5">To validate that the logical model correctly implements all UML attributes defined or referenced in the Core Package.</p>
+<requirement id="_597f49da-a98f-c33c-d2b1-c05ba06b41e9" model="ogc" type="verification" anchor="/conf/core/classes-attributes"><title>Testing logical model attributes from core conceptual models</title><identifier>/conf/core/classes-attributes</identifier><classification><tag>target</tag><value>/req/core/classes-attributes</value></classification>
+<component id="_988b673a-3743-3322-0115-ffa88d9dd9e5" class="test-purpose"><p id="_e83eeb04-673c-552f-024d-adbbbfa204a5">To validate that the logical model correctly implements all UML attributes defined or referenced in the Core Package.</p>
 </component><component id="_e24e8634-a25d-34c7-3d02-b6d27b9c93f7" class="test-method-type"><p id="_4e0f8b91-4fa4-895d-5df2-d941aa8504eb">Manual Inspection</p>
 </component><description id="_81b6fdf3-14cf-6ad3-ca17-f08e2013c788"><p id="_ea3424bb-8634-bcd0-97dd-ad2d120e9730">Validate that all attributes of UML models from the Core package are represented in the logical model. Validate that those attributes have the same name, definition, type, and multiplicity as specified by the Core package.</p>
 </description>
 
 </requirement>
 
-<requirement id="_2f5cac98-b966-ea98-cd11-3399ebfe0013" model="ogc" type="verification" anchor="/conf/core/concrete-value-types">
-<title>Testing whether abstract value types in the core conceptual models are replaced with concrete value types</title><identifier>/conf/core/concrete-value-types</identifier><classification><tag>target</tag><value>/req/core/concrete-value-types</value></classification><component id="_e6a5e053-6aba-ddbc-a900-a9b5e6fae05c" class="test-purpose"><p id="_14a586b4-115d-1894-a977-80cee14dcca0">To validate that the logical model correctly provides concrete value types for all UML attributes that are assigned the AbstractValueType value class.</p>
+<requirement id="_f4acfb10-5d6a-5733-825a-cf77dc9e5cef" model="ogc" type="verification" anchor="/conf/core/concrete-value-types"><title>Testing whether abstract value types in the core conceptual models are replaced with concrete value types</title><identifier>/conf/core/concrete-value-types</identifier><classification><tag>target</tag><value>/req/core/concrete-value-types</value></classification>
+<component id="_e6a5e053-6aba-ddbc-a900-a9b5e6fae05c" class="test-purpose"><p id="_14a586b4-115d-1894-a977-80cee14dcca0">To validate that the logical model correctly provides concrete value types for all UML attributes that are assigned the AbstractValueType value class.</p>
 </component><component id="_b276dd69-fed2-4211-e74c-767294063092" class="test-method-type"><p id="_db2bf47e-2b69-b3f9-765a-f42d7843896d">Manual Inspection</p>
 </component><description id="_d9eb26cc-07c6-5577-06b5-594ac55971fe"><p id="_080b0db1-f6fb-06ea-6b60-fdda54c08c28">Validate that all attributes of UML models from the Core package that utilize AbstractValueType are represented in the logical model with a concrete value type. Validate that there is no usage of the AbstractValueType class in the logical model.</p>
 </description>
@@ -1347,7 +1347,7 @@
 </requirement>
 </clause>
 
-<clause id="_6e384c09-352f-52b9-ac1b-e1028df615af" anchor="conf-model-extended" obligation="normative">
+<clause id="_8dd9b892-8170-b14d-c6a4-18c0f003f087" anchor="conf-model-extended" obligation="normative">
 <title id="_32045a5c-906a-36dd-953e-46b842dc3a72">Conformance test suite for the extended conceptual models</title>
 <p id="_56f020b3-4d61-e4a6-9399-3391b499e572">The logical model may decide on which UML classes in the extended conceptual models to implement on an as needed basis.</p>
 
@@ -1355,38 +1355,38 @@
 
 <p id="_125f6f18-55fb-e842-f9f7-f5879063f78f">Therefore by default, if the minimum obligation in a relationship to a UML class is zero, then that UML class does not have to be implemented.</p>
 
-<requirement id="_06819b8f-fe03-0c22-a8c5-b709cbd6a4ad" model="ogc" type="conformanceclass" anchor="/conf/extended">
-<title>Testing the logical implementation of extended conceptual models</title><identifier>/conf/extended</identifier><subject>Logical model</subject><classification><tag>target</tag><value>/req/extended</value></classification><description id="_769fd24c-8784-6c27-8841-bd0be53dc036"><p id="_be5bd9d6-04a9-9379-b7f6-1bbb152caa82">Test whether the logical model implementation of any of the MUDDI extended conceptual models conform to their specifications.</p>
+<requirement id="_186954c3-a3fd-1ca6-bad2-0b7f0dbe91cf" model="ogc" type="conformanceclass" anchor="/conf/extended"><title>Testing the logical implementation of extended conceptual models</title><identifier>/conf/extended</identifier><subject>Logical model</subject><classification><tag>target</tag><value>/req/extended</value></classification>
+<description id="_769fd24c-8784-6c27-8841-bd0be53dc036"><p id="_be5bd9d6-04a9-9379-b7f6-1bbb152caa82">Test whether the logical model implementation of any of the MUDDI extended conceptual models conform to their specifications.</p>
 </description><requirement id="_689468f2-6e7f-95df-dd51-2616464a926b" model="ogc" type="verification"> <identifier>/conf/extended/classes-concepts</identifier></requirement><requirement id="_24b30af3-29fe-a971-d6af-0889f9dfeea4" model="ogc" type="verification"> <identifier>/conf/extended/classes-associations</identifier></requirement><requirement id="_f4df2882-f6da-0c6c-5488-10984d700ba5" model="ogc" type="verification"> <identifier>/conf/extended/classes-attributes</identifier></requirement><requirement id="_4242aa7f-c534-ce66-4cbd-53acf7f69ce4" model="ogc" type="verification"> <identifier>/conf/extended/concrete-value-types</identifier></requirement>
 
 </requirement>
 
-<requirement id="_14f8c543-2ebc-2ae3-fc19-f85ff402a53b" model="ogc" type="verification" anchor="/conf/extended/classes-concepts">
-<title>Testing logical model concepts from the extended conceptual models</title><identifier>/conf/extended/classes-concepts</identifier><classification><tag>target</tag><value>/req/extended/classes-concepts</value></classification><component id="_475e1add-1091-a0b0-ddb1-d5fa45113f30" class="test-purpose"><p id="_ba99f5e9-f7f0-8f91-b988-7379b7b39664">To validate that the logical model correctly implements the UML classes defined or referenced in the Extended Package.</p>
+<requirement id="_60390041-434c-0c48-f1d3-e7d7fb57b052" model="ogc" type="verification" anchor="/conf/extended/classes-concepts"><title>Testing logical model concepts from the extended conceptual models</title><identifier>/conf/extended/classes-concepts</identifier><classification><tag>target</tag><value>/req/extended/classes-concepts</value></classification>
+<component id="_475e1add-1091-a0b0-ddb1-d5fa45113f30" class="test-purpose"><p id="_ba99f5e9-f7f0-8f91-b988-7379b7b39664">To validate that the logical model correctly implements the UML classes defined or referenced in the Extended Package.</p>
 </component><component id="_2b28c549-1681-dd0e-ac8b-da8950934b6e" class="test-method-type"><p id="_710f6059-30bb-c596-fe54-76c736dc9ac6">Manual Inspection</p>
 </component><description id="_ac847fea-e314-9ff4-b03c-de4d531349be"><p id="_2c9ea60b-ef90-e90c-8d2a-900d365ef655">Validate that for every UML class adopted from the Extended Package in the logical model, the logical model contains an element which represents the same concept as that defined for the UML class.</p>
 </description>
 
 </requirement>
 
-<requirement id="_2341e348-0b3a-d6ad-f081-6363f82057a5" model="ogc" type="verification" anchor="/conf/extended/classes-attributes">
-<title>Testing logical model attributes from the extended conceptual models</title><identifier>/conf/extended/classes-attributes</identifier><classification><tag>target</tag><value>/req/extended/classes-attributes</value></classification><component id="_dd7d70a8-c109-a67a-2249-e42dd4ef8b5c" class="test-purpose"><p id="_f3b765d1-2d1c-5680-ff08-77f221ee9613">To validate that the logical model correctly implements all attributes from the adopted UML classes defined or referenced in the Extended Package.</p>
+<requirement id="_f624c214-458b-2713-b5b1-0422ad7b5371" model="ogc" type="verification" anchor="/conf/extended/classes-attributes"><title>Testing logical model attributes from the extended conceptual models</title><identifier>/conf/extended/classes-attributes</identifier><classification><tag>target</tag><value>/req/extended/classes-attributes</value></classification>
+<component id="_dd7d70a8-c109-a67a-2249-e42dd4ef8b5c" class="test-purpose"><p id="_f3b765d1-2d1c-5680-ff08-77f221ee9613">To validate that the logical model correctly implements all attributes from the adopted UML classes defined or referenced in the Extended Package.</p>
 </component><component id="_4bceb3da-d9c8-db68-8c2a-479c28cfc07f" class="test-method-type"><p id="_7d8b3d4c-fd2d-0fff-fb8d-7e2ef1431b12">Manual Inspection</p>
 </component><description id="_43ad390d-8e26-8db0-0cb9-b433c968f5ec"><p id="_49d8abd4-da6a-9e50-d88f-7f2c48300ae2">Validate that all attributes of UML models adopted from the Extended package are implemented in the logical model. Validate that those attributes have the same name, definition, type, and multiplicity as specified by the Extended package.</p>
 </description>
 
 </requirement>
 
-<requirement id="_1f23bfb4-ca87-3f8e-6d09-d230b091109c" model="ogc" type="verification" anchor="/conf/extended/classes-associations">
-<title>Testing logical model associations from the extended conceptual models</title><identifier>/conf/extended/classes-associations</identifier><classification><tag>target</tag><value>/req/extended/classes-associations</value></classification><component id="_1464efd0-7965-9edd-c8d9-30002fe67668" class="test-purpose"><p id="_9a427ec5-e517-2f10-f787-b78a217ff90c">To validate that the logical model correctly implements the adopted UML associations defined or referenced in the Extended Package.</p>
+<requirement id="_56639cd7-1ae9-e581-7299-8354a3aa1fbe" model="ogc" type="verification" anchor="/conf/extended/classes-associations"><title>Testing logical model associations from the extended conceptual models</title><identifier>/conf/extended/classes-associations</identifier><classification><tag>target</tag><value>/req/extended/classes-associations</value></classification>
+<component id="_1464efd0-7965-9edd-c8d9-30002fe67668" class="test-purpose"><p id="_9a427ec5-e517-2f10-f787-b78a217ff90c">To validate that the logical model correctly implements the adopted UML associations defined or referenced in the Extended Package.</p>
 </component><component id="_13c0aef9-f383-5524-93ae-9aeb093923f2" class="test-method-type"><p id="_7572ae1d-f7ae-88cc-4e56-20a4617191bd">Manual Inspection</p>
 </component><description id="_ab9684cd-08c2-ce0f-83e8-4d797146203e"><p id="_3dc783bb-a4fd-a564-36e7-3c1480de5090">Validate that all adopted UML associations from the Extended package are represented in the logical model. Validate that those relationships have the same source, target, direction, roles, and multiplicities as those documented in the Extended package.</p>
 </description>
 
 </requirement>
 
-<requirement id="_c3091027-7610-6235-9e09-4fc2db472280" model="ogc" type="verification" anchor="/conf/extended/concrete-value-types">
-<title>Testing whether abstract value types in the extended conceptual models are replaced with concrete value types</title><identifier>/conf/extended/concrete-value-types</identifier><classification><tag>target</tag><value>/req/extended/concrete-value-types</value></classification><component id="_5c671678-9156-11fd-8c8d-1ce6c02c402f" class="test-purpose"><p id="_b849d1cd-fd64-ebc9-a027-ac63b0f0e7d2">To validate that the logical model correctly provides concrete value types for all UML attributes that are assigned the AbstractValueType value class.</p>
+<requirement id="_6d82a79f-eaf6-0982-c592-e6e1a93c9864" model="ogc" type="verification" anchor="/conf/extended/concrete-value-types"><title>Testing whether abstract value types in the extended conceptual models are replaced with concrete value types</title><identifier>/conf/extended/concrete-value-types</identifier><classification><tag>target</tag><value>/req/extended/concrete-value-types</value></classification>
+<component id="_5c671678-9156-11fd-8c8d-1ce6c02c402f" class="test-purpose"><p id="_b849d1cd-fd64-ebc9-a027-ac63b0f0e7d2">To validate that the logical model correctly provides concrete value types for all UML attributes that are assigned the AbstractValueType value class.</p>
 </component><component id="_49dac24a-6bfd-21c9-a8f0-91181b1b9357" class="test-method-type"><p id="_7c98e2a0-0967-a801-019c-48abc71814a3">Manual Inspection</p>
 </component><description id="_76cff407-9b41-96ff-813c-f2e87c3828b9"><p id="_3fd7c4f7-9cd5-58e2-bed3-2bc6c76ae222">Validate that all attributes of UML models adopted from the Extended package that utilize AbstractValueType are represented in the logical model with a concrete value type. Validate that there is no usage of the AbstractValueType class in the logical model.</p>
 </description>
@@ -1395,9 +1395,9 @@
 </clause>
 </annex><bibliography><references id="_08e4a7cd-1a73-9a2a-4dac-fc841681bf21" normative="true" obligation="informative">
 <title id="_270c5ee6-077e-f285-ff95-287984a30140">Normative references</title><p id="_1e0e85f2-a241-464a-90af-046b5883d60f">There are no normative references in this document.</p>
-</references><references id="_017d85ca-66fd-3a6e-16ae-c59fc89ca6f0" normative="false" obligation="informative">
-<title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title><bibitem id="_b3b757da-acc0-4998-28cf-693f22115a25" type="standard" schema-version="v1.5.6" anchor="OGC_17-090r1">
-  <fetched>2026-07-12</fetched>
+</references><references id="_8021a30e-c240-7fab-69fd-54d3825615f0" normative="false" obligation="informative">
+<title id="_50ceb1e1-516f-2673-d73d-4f0c58b4d023">Bibliography</title><bibitem id="_d49c2b38-a5f0-e8e1-5dfc-1154799cd5d0" type="standard" schema-version="v1.5.6" anchor="OGC_17-090r1">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-main">Model for Underground Data Definition and Integration (MUDDI) Engineering Report</title>
 
@@ -1446,8 +1446,8 @@
   <language>en</language>
   <script>Latn</script>
   <abstract language="en" script="Latn">The recently published Underground Infrastructure Concept Development Study (UICDS) Engineering Report [1] examines the present state of underground infrastructure information (UGII), costs and benefits of that state, as well as future opportunities for an improved state. That report describes a number of candidate models for UGII and recommends a number of follow-on activities, including development of a prototype UGII integration model to support subsequent UGII integration and exchange initiatives. The present report describes the design and development of conceptual UGII integration model MUDDI (Model for Underground Data Definition and Interchange). The goal of MUDDI is not to replace existing models but to serve as the basis for integration of datasets from different models, at the levels of detail required to address application use cases described in [1]. MUDDI as described here is a conceptual model which will serve as the basis for one or more conformant and interchangeable physical implementations such as GML (Geographic Markup Language) or SFS (Simple Features SQL). As a prototype model, the current version of MUDDI is also not intended to be final, but to serve as an input to the proposed OGC Underground Infrastructure Pilot and similar activities which will in turn serve to refine and improve the model through implementation and deployment in realistic application scenarios.</abstract>
-</bibitem><bibitem id="_caf32bab-c497-7d8a-0918-e85e22f7371b" type="standard" schema-version="v1.5.6" anchor="OGC_08-131">
-  <fetched>2026-07-12</fetched>
+</bibitem><bibitem id="_e2a7f00a-3456-5c0e-a96a-2c6b1682802d" type="standard" schema-version="v1.5.6" anchor="OGC_08-131">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-intro">The Specification Model</title>
 
@@ -1499,8 +1499,8 @@
   <script>Latn</script>
   <abstract language="en" script="Latn">This standard contains requirements for writing standards to be used for any document whose
 eventual purpose is the specification of requirements for software, services or data structures. </abstract>
-</bibitem><bibitem id="_394310f5-0305-098a-68eb-76cded74ed91" type="standard" schema-version="v1.5.6" anchor="OGC_17-069r3">
-  <fetched>2026-07-12</fetched>
+</bibitem><bibitem id="_a15082c6-ada7-5493-535c-5b46b0c7b782" type="standard" schema-version="v1.5.6" anchor="OGC_17-069r3">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-intro">OGC API</title>
 
@@ -1573,8 +1573,8 @@ eventual purpose is the specification of requirements for software, services or 
   <abstract language="en" script="Latn">OGC API standards define modular API building blocks to spatially enable Web APIs in a consistent way. The OpenAPI specification is used to define the API building blocks.
 
 The OGC API family of standards is organized by resource type. This standard specifies the fundamental API building blocks for interacting with features. The spatial data community uses the term ‘feature’ for things in the real world that are of interest.</abstract>
-</bibitem><bibitem id="_9991f38e-c280-002b-d5c2-723d9b149138" type="standard" schema-version="v1.5.6" anchor="OGC_21-035r1">
-  <fetched>2026-07-12</fetched>
+</bibitem><bibitem id="_5c9b8b5c-9a4a-c744-52bf-7d412cdb83a5" type="standard" schema-version="v1.5.6" anchor="OGC_21-035r1">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-main">OGC Testbed-17: Model-Driven Standards Engineering Report</title>
 
@@ -1639,8 +1639,8 @@ details state-of-the-art analyses of existing MDA tools with their capabilities 
 provides clear recommendations on how model-driven design can be fully exploited in the context of rich data model and API design efforts.
 
 </abstract>
-</bibitem><bibitem id="_2ced0a87-08c6-0916-c904-d20bf1239653" type="standard" schema-version="v1.5.6" anchor="OGC_17-048">
-  <fetched>2026-07-12</fetched>
+</bibitem><bibitem id="_6122c87e-077c-0ae5-4f7d-b143d0b51329" type="standard" schema-version="v1.5.6" anchor="OGC_17-048">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-main">OGC Underground Infrastructure Concept Study Engineering Report</title>
 
@@ -1696,8 +1696,8 @@ provides clear recommendations on how model-driven design can be fully exploited
   <language>en</language>
   <script>Latn</script>
   <abstract language="en" script="Latn">This report documents the progress made to date by OGC and its members to build a complete picture of the present situation and develop a conceptual framework for action to improve underground infrastructure data interoperability. The report also identifies the most important steps to be taken next in order to develop the necessary data standards and foster their adoption.</abstract>
-</bibitem><bibitem id="_a88a8af7-1872-6793-e50e-071bbdb75764" type="standard" schema-version="v1.5.6" anchor="ISO_19101-1">
-  <fetched>2026-07-12</fetched>
+</bibitem><bibitem id="_b238d1cc-6ecb-4018-d03c-d8a6374268ba" type="standard" schema-version="v1.5.6" anchor="ISO_19101-1">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1795,8 +1795,8 @@ provides clear recommendations on how model-driven design can be fully exploited
   </relation>
   <relation type="obsoletedBy">
     <bibitem>
-      <formattedref>ISO/AWI 19101-1</formattedref>
-      <docidentifier type="ISO" primary="true">ISO/AWI 19101-1</docidentifier>
+      <formattedref>ISO/CD 19101-1</formattedref>
+      <docidentifier type="ISO" primary="true">ISO/CD 19101-1</docidentifier>
     </bibitem>
 
   </relation>
@@ -1830,6 +1830,7 @@ provides clear recommendations on how model-driven design can be fully exploited
       <uri type="obp">https://www.iso.org/obp/ui/en/#!iso:std:59164:en</uri>
       <uri type="rss">https://www.iso.org/contents/data/standard/05/91/59164.detail.rss</uri>
       <docidentifier type="ISO" primary="true">ISO 19101-1:2014</docidentifier>
+      <docidentifier type="iso-undated">ISO 19101-1</docidentifier>
       <docidentifier type="iso-reference">ISO 19101-1:2014(E)</docidentifier>
       <docidentifier type="URN">urn:iso:std:iso:19101:-1:stage-90.92</docidentifier>
       <docnumber>19101</docnumber>
@@ -1903,8 +1904,8 @@ provides clear recommendations on how model-driven design can be fully exploited
       </relation>
       <relation type="obsoletedBy">
         <bibitem>
-          <formattedref>ISO/AWI 19101-1</formattedref>
-          <docidentifier type="ISO" primary="true">ISO/AWI 19101-1</docidentifier>
+          <formattedref>ISO/CD 19101-1</formattedref>
+          <docidentifier type="ISO" primary="true">ISO/CD 19101-1</docidentifier>
         </bibitem>
 
       </relation>
@@ -1917,8 +1918,8 @@ provides clear recommendations on how model-driven design can be fully exploited
   <place>
     <city>Geneva</city>
   </place>
-</bibitem><bibitem id="_9d6f8c83-fbfa-119d-3a03-bcf49dfb4995" schema-version="v1.5.6" anchor="OMG_UML">
-  <fetched>2026-07-12</fetched>
+</bibitem><bibitem id="_693f5a39-f3cc-bb2e-4575-72b75a659e2a" schema-version="v1.5.6" anchor="OMG_UML">
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="main">Unified Modeling Language</title>
 
@@ -1926,9 +1927,9 @@ provides clear recommendations on how model-driven design can be fully exploited
   <uri type="pdf">https://www.omg.org/spec/UML/2.5/PDF</uri>
   <docidentifier type="OMG" primary="true">OMG UML 2.5</docidentifier>
   <date type="published">
-    <on>2015-05-01</on>
+    <on>2015-05-31</on>
   </date>
-  <version>2.5 (2015-05-01)</version><language>en</language><script>Latn</script>
+  <version>2.5 (2015-05-31)</version><language>en</language><script>Latn</script>
   <abstract language="en" script="Latn">A specification defining a graphical language for visualizing, specifying, constructing, and documenting the artifacts of distributed object systems.</abstract>
   <status>
     <stage>formal</stage>
